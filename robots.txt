@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://comuna8-barber-demo.lavishconch32.chatgpt.site/sitemap.xml
